@@ -1,0 +1,2412 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-05",
+  "categories": [
+    "Regions",
+    "Weapons",
+    "Vehicles",
+    "Clothing",
+    "Appearance",
+    "Items & collectibles",
+    "Secrets",
+    "Wildlife",
+    "Random events",
+    "Missions",
+    "Money",
+    "Mechanics",
+    "Shops & services",
+    "Properties",
+    "Characters",
+    "Activities",
+    "Achievements",
+    "Radio & music",
+    "Updates",
+    "Other systems"
+  ],
+  "entries": [
+    {
+      "id": "vice-city",
+      "category": "Regions",
+      "name": "Vice City",
+      "description": "Major urban region of Leonida.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/only-in-leonida/ambrosia",
+        "https://www.rockstargames.com/VI"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media/screenshots",
+          "label": "Official screenshot gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "keys",
+      "category": "Regions",
+      "name": "Leonida Keys",
+      "description": "Island region in Leonida.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/only-in-leonida/ambrosia",
+        "https://www.rockstargames.com/VI"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media/screenshots",
+          "label": "Official screenshot gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "gellhorn",
+      "category": "Regions",
+      "name": "Port Gellhorn",
+      "description": "A named region and Chapter 2 setting.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/only-in-leonida/ambrosia",
+        "https://www.rockstargames.com/VI"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media/screenshots",
+          "label": "Official screenshot gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "grassrivers",
+      "category": "Regions",
+      "name": "Grassrivers",
+      "description": "Wetland region.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/only-in-leonida/ambrosia",
+        "https://www.rockstargames.com/VI"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media/screenshots",
+          "label": "Official screenshot gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "ambrosia",
+      "category": "Regions",
+      "name": "Ambrosia",
+      "description": "Named region of Leonida.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/only-in-leonida/ambrosia",
+        "https://www.rockstargames.com/VI"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media/screenshots",
+          "label": "Official screenshot gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "kalaga",
+      "category": "Regions",
+      "name": "Mount Kalaga",
+      "description": "Named mountain region.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/only-in-leonida/ambrosia",
+        "https://www.rockstargames.com/VI"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media/screenshots",
+          "label": "Official screenshot gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "lucia",
+      "category": "Characters",
+      "name": "Lucia Caminos",
+      "description": "Playable protagonist.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/media"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media",
+          "label": "Official character clips and images"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "jason",
+      "category": "Characters",
+      "name": "Jason Duval",
+      "description": "Playable protagonist.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/media"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media",
+          "label": "Official character clips and images"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "cheetah95",
+      "category": "Vehicles",
+      "name": "1995 Grotti Cheetah",
+      "description": "Featured on the official Ultimate Edition page; exact availability and stock performance need entry-level research.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+          "label": "Official benefit images"
+        }
+      ],
+      "attributes": {
+        "Edition context": "Ultimate Edition",
+        "Top speed": null
+      },
+      "missable": null
+    },
+    {
+      "id": "ganado-retro",
+      "category": "Vehicles",
+      "name": "Ganado Retro Build",
+      "description": "Featured on the official Ultimate Edition page; exact availability and stock performance need entry-level research.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+          "label": "Official benefit images"
+        }
+      ],
+      "attributes": {
+        "Edition context": "Ultimate Edition",
+        "Top speed": null
+      },
+      "missable": null
+    },
+    {
+      "id": "squalo",
+      "category": "Vehicles",
+      "name": "Shitzu Squalo",
+      "description": "Featured on the official Ultimate Edition page; exact availability and stock performance need entry-level research.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+          "label": "Official benefit images"
+        }
+      ],
+      "attributes": {
+        "Edition context": "Ultimate Edition",
+        "Top speed": null
+      },
+      "missable": null
+    },
+    {
+      "id": "dominator67",
+      "category": "Vehicles",
+      "name": "1967 Vapid Dominator Buggy",
+      "description": "Featured on the official Ultimate Edition page; exact availability and stock performance need entry-level research.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+          "label": "Official benefit images"
+        }
+      ],
+      "attributes": {
+        "Edition context": "Ultimate Edition",
+        "Top speed": null
+      },
+      "missable": null
+    },
+    {
+      "id": "morgan",
+      "category": "Weapons",
+      "name": "Hawk & Little Morgan Revolvers",
+      "description": "Official Ultimate Edition content; individual variant statistics and acquisition conditions remain unverified here.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+          "label": "Official benefit gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "personalized",
+      "category": "Weapons",
+      "name": "Personalized Weapon Variants",
+      "description": "Official Ultimate Edition content; individual variant statistics and acquisition conditions remain unverified here.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+          "label": "Official benefit gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "vice-style",
+      "category": "Clothing",
+      "name": "Vice City Style",
+      "description": "Named in Rockstar’s Ultimate Edition content overview. Exact map position, stock and pricing are not yet recorded.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "saras",
+      "category": "Shops & services",
+      "name": "Sara’s Unisex Salon",
+      "description": "Named in Rockstar’s Ultimate Edition content overview. Exact map position, stock and pricing are not yet recorded.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "stock305",
+      "category": "Shops & services",
+      "name": "Stock 305 Clothing Store",
+      "description": "Named in Rockstar’s Ultimate Edition content overview. Exact map position, stock and pricing are not yet recorded.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "electric-fang",
+      "category": "Shops & services",
+      "name": "Electric Fang Tattoo Parlor",
+      "description": "Named in Rockstar’s Ultimate Edition content overview. Exact map position, stock and pricing are not yet recorded.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "rideout",
+      "category": "Shops & services",
+      "name": "Rideout Customs Mod Shop",
+      "description": "Named in Rockstar’s Ultimate Edition content overview. Exact map position, stock and pricing are not yet recorded.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "willie",
+      "category": "Shops & services",
+      "name": "One-Eyed Willie’s Mod Shop",
+      "description": "Named in Rockstar’s Ultimate Edition content overview. Exact map position, stock and pricing are not yet recorded.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "goodtime",
+      "category": "Shops & services",
+      "name": "Goodtime Gear",
+      "description": "Named in Rockstar’s Ultimate Edition content overview. Exact map position, stock and pricing are not yet recorded.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "ptt",
+      "category": "Shops & services",
+      "name": "PTT Youngin$ Illegal Goods Store",
+      "description": "Named in Rockstar’s Ultimate Edition content overview. Exact map position, stock and pricing are not yet recorded.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/editions/ultimate-edition"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "vintage-outfits",
+      "category": "Clothing",
+      "name": "Vintage Vice City outfits",
+      "description": "Limited-time launch purchase bonus; wardrobe access reported.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media",
+          "label": "Official Vintage Vice City gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "vintage-hair",
+      "category": "Appearance",
+      "name": "Vintage Vice City hairstyles",
+      "description": "Limited-time launch purchase bonus; salon Special menu reported.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media",
+          "label": "Official Vintage Vice City gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "vintage-wrap",
+      "category": "Weapons",
+      "name": "Vintage Vice City weapon pattern",
+      "description": "Limited-time launch purchase bonus; weapon cosmetics menu reported.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.rockstargames.com/VI/media",
+          "label": "Official Vintage Vice City gallery"
+        }
+      ],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "stanier55",
+      "category": "Vehicles",
+      "name": "1955 Vapid Stanier",
+      "description": "Named in official Vintage Vice City Pack screenshot gallery.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Officially confirmed",
+      "sources": [
+        "https://www.rockstargames.com/VI/media",
+        "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "High",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "nipper",
+      "category": "Weapons",
+      "name": "Assassin Nipper .38",
+      "description": "PC Gamer reports a free suppressed unique pistol in a shipwreck cache on the eastern island of Permit Keys.",
+      "subcategory": "",
+      "region": "Permit Keys",
+      "chapter": 1,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+          "label": "Published in-game images and location guide"
+        }
+      ],
+      "attributes": {
+        "Damage": null,
+        "Magazine capacity": null,
+        "Price": null
+      },
+      "missable": null
+    },
+    {
+      "id": "laird",
+      "category": "Weapons",
+      "name": "Kingfishers Laird 350",
+      "description": "Reported unique bolt-action rifle found at a Kingfisher hideout; suppressor compatibility not reported.",
+      "subcategory": "",
+      "region": "Leonida Keys",
+      "chapter": 1,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+          "label": "Published in-game images and location guide"
+        }
+      ],
+      "attributes": {
+        "Damage": null,
+        "Magazine capacity": null,
+        "Price": null
+      },
+      "missable": null
+    },
+    {
+      "id": "scrapper",
+      "category": "Weapons",
+      "name": "Scrapper VF5C",
+      "description": "Reported unique SMG at La Cascara Motel, upstairs near the in-game safe.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+          "label": "Published in-game images and location guide"
+        }
+      ],
+      "attributes": {
+        "Damage": null,
+        "Magazine capacity": null,
+        "Price": null
+      },
+      "missable": null
+    },
+    {
+      "id": "kolt556",
+      "category": "Weapons",
+      "name": "Kolt & Associates 556",
+      "description": "Reported unique Duke Carbine variant in a Kolt stash house.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "reference",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+          "label": "Published in-game images and location guide"
+        }
+      ],
+      "attributes": {
+        "Damage": null,
+        "Magazine capacity": null,
+        "Price": null
+      },
+      "missable": null
+    },
+    {
+      "id": "thrax",
+      "category": "Vehicles",
+      "name": "Truffade Thrax",
+      "description": "Reported in-game speed rating, not a measured road speed. Independent standardized tests are still needed.",
+      "subcategory": "Supercar (reported)",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gta6land.com/en/guides/gta-6-fastest-cars",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Reported speed rating / 10": 8.7,
+        "Top speed (mph)": null,
+        "Test conditions": null
+      },
+      "missable": null
+    },
+    {
+      "id": "emerus",
+      "category": "Vehicles",
+      "name": "Progen Emerus",
+      "description": "Reported in-game speed rating, not a measured road speed. Independent standardized tests are still needed.",
+      "subcategory": "Supercar (reported)",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gta6land.com/en/guides/gta-6-fastest-cars",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Reported speed rating / 10": 8.3,
+        "Top speed (mph)": null,
+        "Test conditions": null
+      },
+      "missable": null
+    },
+    {
+      "id": "vitello",
+      "category": "Vehicles",
+      "name": "Pegassi Vitello",
+      "description": "Reported in-game speed rating, not a measured road speed. Independent standardized tests are still needed.",
+      "subcategory": "Supercar (reported)",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gta6land.com/en/guides/gta-6-fastest-cars",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Reported speed rating / 10": 8.2,
+        "Top speed (mph)": null,
+        "Test conditions": null
+      },
+      "missable": null
+    },
+    {
+      "id": "gator",
+      "category": "Wildlife",
+      "name": "American alligator",
+      "description": "Reported in official imagery or community wildlife catalogues. Exact habitat boundaries, spawn rates and active hours are not established in this dataset.",
+      "subcategory": "",
+      "region": "Grassrivers",
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gtawiki.app/animals",
+        "https://gta6db.io/animals"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Spawn probability": null,
+        "Active hours": null,
+        "Weather": null
+      },
+      "missable": null
+    },
+    {
+      "id": "flamingo",
+      "category": "Wildlife",
+      "name": "Flamingo",
+      "description": "Reported in official imagery or community wildlife catalogues. Exact habitat boundaries, spawn rates and active hours are not established in this dataset.",
+      "subcategory": "",
+      "region": "Grassrivers",
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gtawiki.app/animals",
+        "https://gta6db.io/animals"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Spawn probability": null,
+        "Active hours": null,
+        "Weather": null
+      },
+      "missable": null
+    },
+    {
+      "id": "dolphin",
+      "category": "Wildlife",
+      "name": "Dolphin",
+      "description": "Reported in official imagery or community wildlife catalogues. Exact habitat boundaries, spawn rates and active hours are not established in this dataset.",
+      "subcategory": "",
+      "region": "Leonida Keys",
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gtawiki.app/animals",
+        "https://gta6db.io/animals"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Spawn probability": null,
+        "Active hours": null,
+        "Weather": null
+      },
+      "missable": null
+    },
+    {
+      "id": "deer",
+      "category": "Wildlife",
+      "name": "Deer",
+      "description": "Reported in official imagery or community wildlife catalogues. Exact habitat boundaries, spawn rates and active hours are not established in this dataset.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gtawiki.app/animals",
+        "https://gta6db.io/animals"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Spawn probability": null,
+        "Active hours": null,
+        "Weather": null
+      },
+      "missable": null
+    },
+    {
+      "id": "iguana",
+      "category": "Wildlife",
+      "name": "Iguana",
+      "description": "Reported in official imagery or community wildlife catalogues. Exact habitat boundaries, spawn rates and active hours are not established in this dataset.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gtawiki.app/animals",
+        "https://gta6db.io/animals"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Spawn probability": null,
+        "Active hours": null,
+        "Weather": null
+      },
+      "missable": null
+    },
+    {
+      "id": "turtle",
+      "category": "Wildlife",
+      "name": "Sea turtle",
+      "description": "Reported in official imagery or community wildlife catalogues. Exact habitat boundaries, spawn rates and active hours are not established in this dataset.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://gtawiki.app/animals",
+        "https://gta6db.io/animals"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Spawn probability": null,
+        "Active hours": null,
+        "Weather": null
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-1",
+      "category": "Missions",
+      "name": "Prologue",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-2",
+      "category": "Missions",
+      "name": "Gone Fishing",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-3",
+      "category": "Missions",
+      "name": "Gear Up",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-4",
+      "category": "Missions",
+      "name": "Just A Scratch",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-5",
+      "category": "Missions",
+      "name": "Lab Fees",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-6",
+      "category": "Missions",
+      "name": "Unwanted Attention",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-7",
+      "category": "Missions",
+      "name": "Pipework",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-8",
+      "category": "Missions",
+      "name": "Hey Arnold!",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-9",
+      "category": "Missions",
+      "name": "Island Dreams",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-10",
+      "category": "Missions",
+      "name": "Feng Shui",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-11",
+      "category": "Missions",
+      "name": "Coming Home",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-12",
+      "category": "Missions",
+      "name": "Buck Me",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-13",
+      "category": "Missions",
+      "name": "Clean Up After Donnie",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-14",
+      "category": "Missions",
+      "name": "Down to Earth",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-15",
+      "category": "Missions",
+      "name": "Clear Skies",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-16",
+      "category": "Missions",
+      "name": "Day Release",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-17",
+      "category": "Missions",
+      "name": "Swamped",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-18",
+      "category": "Missions",
+      "name": "Recalibration",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-19",
+      "category": "Missions",
+      "name": "Tourist Trap",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-20",
+      "category": "Missions",
+      "name": "Home Sweet Home",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m1-21",
+      "category": "Missions",
+      "name": "Discharge Time",
+      "description": "Listed in the published Chapter 1 mission guide. Detailed walkthrough pending.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 1,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "Published sequence; one redacted mission omitted"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-1",
+      "category": "Missions",
+      "name": "What's in the Bag?",
+      "description": "Chapter opening.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-2",
+      "category": "Missions",
+      "name": "Ambulance Chaser",
+      "description": "Follow the available story objective.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-3",
+      "category": "Missions",
+      "name": "Just Moved In",
+      "description": "Complete the motel-related shopping objective.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-4",
+      "category": "Missions",
+      "name": "Girls’ Trip",
+      "description": "Follow Lucia’s contact.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-5",
+      "category": "Missions",
+      "name": "Moses",
+      "description": "Vehicle registration tutorial.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://www.youtube.com/watch?v=xU3VMbon1PU&t=360s",
+          "label": "Community chapter guide (6:00 vehicle jobs; spoilers)"
+        }
+      ],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-6",
+      "category": "Missions",
+      "name": "Daily Driver",
+      "description": "Follow Moses’s vehicle job.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-7",
+      "category": "Missions",
+      "name": "Slam Dunk",
+      "description": "Follow Dunk’s story job.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-8",
+      "category": "Missions",
+      "name": "Breakfast Run",
+      "description": "Continue the story objective.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-9",
+      "category": "Missions",
+      "name": "Coffee Break",
+      "description": "Reported unlock for switching protagonists.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-10",
+      "category": "Missions",
+      "name": "Afternoon Delight",
+      "description": "Follow Vicki’s job.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": null
+    },
+    {
+      "id": "m2-11",
+      "category": "Missions",
+      "name": "Checking Out",
+      "description": "Chapter transition; check motel collectibles and make a separate manual save before proceeding.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Order": "PC Gamer main-mission sequence; other guides include extra tasks"
+      },
+      "missable": true
+    },
+    {
+      "id": "starlet",
+      "category": "Properties",
+      "name": "Starlet Motel",
+      "description": "Chapter 2 home base according to published walkthroughs. Make a manual save before leaving the chapter.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "motel-cards",
+      "category": "Items & collectibles",
+      "name": "Starlet Motel cards and magazines",
+      "description": "A chapter guide reports two cards and two magazines at the motel. Exact positions and alternative pickups need verification.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://vifieldguide.com/walkthrough/chapter-2/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "victor-card",
+      "category": "Items & collectibles",
+      "name": "Victor Maravilla card",
+      "description": "A chapter guide reports a card on the motel kitchen fridge and an alternative pickup in Ambrosia.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://vifieldguide.com/walkthrough/chapter-2/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "alvan-glasses",
+      "category": "Clothing",
+      "name": "Alvan’s glasses",
+      "description": "Reported limited accessory from the Missing Person encounter. Check linked guide before completing it.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 2,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://vifieldguide.com/walkthrough/chapter-2/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": true
+    },
+    {
+      "id": "gellhorn-outfitters",
+      "category": "Shops & services",
+      "name": "Gellhorn Outfitters",
+      "description": "Chapter 2 guides mention this shop in the optional Pick Up a Gun task.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "mckittrick",
+      "category": "Activities",
+      "name": "McKittrick Farm job",
+      "description": "Reported optional farm work unlocked through a flyer at the Starlet Motel.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "cash-operations",
+      "category": "Money",
+      "name": "Illegal operations (in-game)",
+      "description": "Published guide recommends in-game loot activities in Chapters 2 and 3. Net earnings and repeatability are not verified here.",
+      "subcategory": "",
+      "region": null,
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {
+        "Profit per hour": null
+      },
+      "missable": null
+    },
+    {
+      "id": "money-moses",
+      "category": "Money",
+      "name": "Moses vehicle jobs",
+      "description": "Reported vehicle jobs in Chapter 2; check Moses after registration. Payouts depend on the job and are not yet recorded.",
+      "subcategory": "",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "legendary-animals",
+      "category": "Money",
+      "name": "Legendary animal rewards",
+      "description": "Published money guide describes legendary animals as a source of in-game rewards. Specific payouts need research.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "parrot",
+      "category": "Secrets",
+      "name": "Key Lento parrot interaction",
+      "description": "PC Gamer reports that a parrot interaction during the Exotic Animals Front activity reveals an extra in-game stash.",
+      "subcategory": "",
+      "region": "Key Lento",
+      "chapter": null,
+      "spoiler": true,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "scan",
+      "category": "Mechanics",
+      "name": "Vehicle scanning",
+      "description": "Two community guides describe vehicle discovery via the in-game WAiNK app.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://leonidaguide.gg/en/guides/gta-6-scoperta-veicoli-armi-animali/",
+        "https://gta.tech4gamers.com/gta-6/collectibles/progress-database/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "study",
+      "category": "Mechanics",
+      "name": "Wildlife study",
+      "description": "Community guides describe studying live animals with binoculars to log discoveries.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://leonidaguide.gg/en/guides/gta-6-scoperta-veicoli-armi-animali/",
+        "https://gta.tech4gamers.com/gta-6/collectibles/progress-database/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "weapon-log",
+      "category": "Mechanics",
+      "name": "Weapon discovery",
+      "description": "Community guides report that holding weapons records them in the Progress database.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://leonidaguide.gg/en/guides/gta-6-scoperta-veicoli-armi-animali/",
+        "https://gta.tech4gamers.com/gta-6/collectibles/progress-database/"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": null,
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    },
+    {
+      "id": "patch930",
+      "category": "Updates",
+      "name": "Title Update 930.087.001",
+      "description": "November 30 update reported by Shacknews; linked official notes for platform-specific changes.",
+      "subcategory": "",
+      "region": null,
+      "chapter": null,
+      "spoiler": false,
+      "evidence": "Community reported",
+      "sources": [
+        "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26",
+        "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+      ],
+      "checked": "2026-12-05",
+      "discovered": null,
+      "version": "930.087.001",
+      "platform": "PS5 / Xbox Series X|S (game availability; entry-specific platform untested)",
+      "confidence": "Medium",
+      "mode": "Story",
+      "coordinates": null,
+      "media": [],
+      "attributes": {},
+      "missable": null
+    }
+  ],
+  "researchSources": {
+    "launch": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+    "official": "https://www.rockstargames.com/VI",
+    "media": "https://www.rockstargames.com/VI/media",
+    "gallery": "https://www.rockstargames.com/VI/media/screenshots",
+    "edition": "https://www.rockstargames.com/VI/editions/ultimate-edition",
+    "platform": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+    "region": "https://www.rockstargames.com/VI/only-in-leonida/ambrosia",
+    "mission": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+    "chapter": "https://vifieldguide.com/walkthrough/chapter-2/",
+    "zoom": "https://www.gta6zoom.com/en/missions/gta-6-chapter-2-walkthrough/",
+    "weapons": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+    "cars": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+    "carstat": "https://gta6land.com/en/guides/gta-6-fastest-cars",
+    "money": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+    "wild": "https://gtawiki.app/animals",
+    "wild2": "https://gta6db.io/animals",
+    "bonus": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/",
+    "safe": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/",
+    "discovery": "https://leonidaguide.gg/en/guides/gta-6-scoperta-veicoli-armi-animali/",
+    "discovery2": "https://gta.tech4gamers.com/gta-6/collectibles/progress-database/",
+    "patch": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    "patch2": "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26",
+    "db": "https://gtadb.gg/",
+    "map": "https://sixintelhq.com/map",
+    "policy": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material",
+    "video": "https://www.youtube.com/watch?v=T95WGWkx7P0",
+    "chaptervideo": "https://www.youtube.com/watch?v=xU3VMbon1PU&t=360s"
+  }
+}
